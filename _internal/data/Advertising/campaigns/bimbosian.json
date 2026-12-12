@@ -1,0 +1,17 @@
+{
+  "id": "bimbosian",
+  "order": 90,
+  "title": "Desired form - Bimbosian",
+  "image": "bimbosian.png",
+  "film_cost": 800,
+  "run_cost": 450,
+  "duration": "permanent",
+  "requires": [
+    "manager:Bimbosian"
+  ],
+  "effects": {
+    "form": "Bimbosian",
+    "form_points": 2.5,
+    "changed_gender_only": false
+  }
+}

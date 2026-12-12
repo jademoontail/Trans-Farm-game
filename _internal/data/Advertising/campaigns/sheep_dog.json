@@ -1,0 +1,17 @@
+{
+  "id": "sheep_dog",
+  "order": 190,
+  "title": "Desired form - Sheep Dog",
+  "image": "sheep_dog.png",
+  "film_cost": 850,
+  "run_cost": 475,
+  "duration": "permanent",
+  "requires": [
+    "sheep_dogs_unlocked"
+  ],
+  "effects": {
+    "form": "Sheep Dog",
+    "form_points": 2.5,
+    "changed_gender_only": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "cow",
+  "order": 10,
+  "title": "Desired form - Cow",
+  "image": "cow.png",
+  "film_cost": 400,
+  "run_cost": 250,
+  "duration": "permanent",
+  "requires": [],
+  "effects": {
+    "form": "Cow",
+    "form_points": 2.5,
+    "changed_gender_only": false
+  }
+}

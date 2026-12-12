@@ -1,0 +1,15 @@
+{
+  "id": "trans_demon",
+  "order": 150,
+  "title": "Trans desired form - Demon",
+  "image": "trans_demon.png",
+  "film_cost": 750,
+  "run_cost": 425,
+  "duration": "permanent",
+  "requires": [],
+  "effects": {
+    "form": "Demon",
+    "form_points": 2.5,
+    "changed_gender_only": true
+  }
+}

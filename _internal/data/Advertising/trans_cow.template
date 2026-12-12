@@ -1,0 +1,15 @@
+{
+  "id": "trans_cow",
+  "order": 100,
+  "title": "Trans desired form - Cow",
+  "image": "trans_cow.png",
+  "film_cost": 500,
+  "run_cost": 300,
+  "duration": "permanent",
+  "requires": [],
+  "effects": {
+    "form": "Cow",
+    "form_points": 2.5,
+    "changed_gender_only": true
+  }
+}

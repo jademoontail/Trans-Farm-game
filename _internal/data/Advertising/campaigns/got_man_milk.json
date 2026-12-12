@@ -1,0 +1,16 @@
+{
+  "id": "got_man_milk",
+  "order": 210,
+  "title": "Got Man Milk?",
+  "image": "got_man_milk.png",
+  "film_cost": 500,
+  "run_cost": 100,
+  "duration": "weekly",
+  "requires": [
+    "man_milk_unlocked"
+  ],
+  "effects": {
+    "product": "Man Milk",
+    "price_bonus": 2
+  }
+}

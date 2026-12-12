@@ -1,0 +1,2 @@
+# One dialogue option per line. Blank lines and # comments are ignored.
+Dog Milk production is on schedule.

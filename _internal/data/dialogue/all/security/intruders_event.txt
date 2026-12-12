@@ -1,0 +1,3 @@
+# One dialogue option per line. Blank lines and # comments are ignored.
+The farm’s growing business has attracted unwanted attention.
+You have one full day to prepare. Assign Security Guards and invest in protection.

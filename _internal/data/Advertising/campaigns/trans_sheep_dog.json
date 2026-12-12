@@ -1,0 +1,17 @@
+{
+  "id": "trans_sheep_dog",
+  "order": 200,
+  "title": "Trans desired form - Sheep Dog",
+  "image": "trans_sheep_dog.png",
+  "film_cost": 950,
+  "run_cost": 525,
+  "duration": "permanent",
+  "requires": [
+    "sheep_dogs_unlocked"
+  ],
+  "effects": {
+    "form": "Sheep Dog",
+    "form_points": 2.5,
+    "changed_gender_only": true
+  }
+}

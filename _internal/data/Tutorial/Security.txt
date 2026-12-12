@@ -1,0 +1,53 @@
+# First non-comment line is the title; following lines are Tori’s dialogue.
+
+[Step 01]
+A safer farm!
+Hey, farmer! Our growing business has attracted some unwanted attention. Intruders unlocks Security once you earn the required daily business revenue (1,000 Credits by default). You have a full day to prepare, so let's make sure your farm is ready!
+
+[Step 02]
+Security points and policies
+Check your Security total and nightly risk here. Repelling one intruder costs 25 Security; capturing one costs 50. Defensive prioritizes repelling, Apprehension prioritizes captures, and Balanced mixes the two. Without free detention space, the farm automatically uses Defensive.
+
+[Step 03]
+Assign your guards
+Use the checkboxes to assign Farmhands to Security without removing their regular jobs. Guard duty reduces productivity, so choose carefully! Species, Happiness and upgrades affect Security. Filter by species to assign several guards together. Former Detainees cannot be guards.
+
+[Step 04]
+Build your defenses
+Head to Upgrades, then Security. Equipment and training improve your guards, fencing and cameras add passive Security, and patrol training reduces the productivity penalty. Surveillance Network reduces the nightly robbery chance from 25% to 15%.
+
+[Step 05]
+Repair damaged facilities
+If an intruder gets through, they might steal Credits, take products or sabotage equipment. Watch for the red exclamation mark on Security. Open Infrastructure to see damage and pay for repairs; damaged equipment stays less effective until repaired.
+
+[Step 06]
+Make room for detainees
+Buy a Detention Center in Upgrades > Security to capture intruders. Basic detention holds two; further upgrades expand capacity to four, eight and sixteen. No upkeep is required. If all slots are occupied, your guards switch to repelling intruders instead.
+
+[Step 07]
+Review criminal reports
+Once detention is built, the Detainees tab appears beside Volunteers. Choose a detainee to review their name, Wanted status, location and bounty. Turn them in for Credits, or open Recondition and Transform after purchasing the facility. Processing a detainee frees their holding slot.
+
+[Step 08]
+Reconditioning research
+Purchase the Reconditioning Facility after building detention. It unlocks the detainee transformation interface and Reconditioning TF Serum. Ordinary nonhuman forms need one regular TF Serum plus one Reconditioning TF Serum. Always check housing and materials before confirming.
+
+[Step 09]
+Transformation preview
+In Detainees, choose Recondition and Transform. Select the form and gender, browse portraits, enter a name or press Reshuffle Name. The preview displays the costs and housing check. Confirm only when you're satisfied; if serum is missing, the game can offer to purchase it. Former Detainees have fixed 200 Happiness and cannot join Security.
+
+[Step 10]
+Exclusive species: Blank
+Special forms have their own research under Upgrades > Farmhands. Blank requires the Reconditioning Facility and Farm Drone research, and shares Latex Drone production and housing. It is available to detainees only and costs one Reconditioning TF Serum, with no regular TF Serum needed.
+
+[Step 11]
+Serum supply and automation
+Buy Reconditioning Serum here, or use the Fabricator and a researched, assigned Fabricator Operator to craft it. Efficient Manufacturing lowers the purchase price, Automated Serum Production adds daily stock, and Automatic Purchasing unlocks automatic buying. Set stock targets, crafting and purchasing preferences, priorities and Credit reserves for each serum type.
+
+[Step 12]
+Meet Alexander Steele
+This is Alexander Steele! He’s a former police officer who wants to get back into action. For 10,000 Credits and one TF Serum, we can turn him into RoboBimbo, giving him a new job as our Chief of Security and a brand-new pair of legs! She’ll boost our guards, add passive Security and reduce patrol productivity penalties. Upgrade her specialization to improve those bonuses!
+
+[Step 13]
+Track your results
+Your incident log records robberies, captures, theft, damage, repairs, bounties and transformations. Search and filter past incidents here. The Overview also has notification settings and visitor bonuses. Keep an eye on capacity, protect your farm, and review your reports. Good luck, farmer! You can replay this tour from Options > Upgrade tutorials > Security.

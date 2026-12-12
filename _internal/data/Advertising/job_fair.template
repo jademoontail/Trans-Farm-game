@@ -1,0 +1,13 @@
+{
+  "id": "job_fair",
+  "order": 230,
+  "title": "Job Fair",
+  "image": "job_fair.png",
+  "film_cost": 500,
+  "run_cost": 100,
+  "duration": "weekly",
+  "requires": [],
+  "effects": {
+    "extra_volunteers": 5
+  }
+}

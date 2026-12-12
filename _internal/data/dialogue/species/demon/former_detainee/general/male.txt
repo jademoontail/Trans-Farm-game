@@ -1,0 +1,3 @@
+# One dialogue option per line. Blank lines and # comments are ignored.
+My work record is up to date.
+All scheduled duties are accounted for.

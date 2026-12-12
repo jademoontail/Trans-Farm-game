@@ -1,0 +1,15 @@
+{
+  "id": "demon",
+  "order": 60,
+  "title": "Desired form - Demon",
+  "image": "demon.png",
+  "film_cost": 650,
+  "run_cost": 375,
+  "duration": "permanent",
+  "requires": [],
+  "effects": {
+    "form": "Demon",
+    "form_points": 2.5,
+    "changed_gender_only": false
+  }
+}

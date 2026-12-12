@@ -1,0 +1,15 @@
+{
+  "id": "goat",
+  "order": 40,
+  "title": "Desired form - Goat",
+  "image": "goat.png",
+  "film_cost": 550,
+  "run_cost": 325,
+  "duration": "permanent",
+  "requires": [],
+  "effects": {
+    "form": "Goat",
+    "form_points": 2.5,
+    "changed_gender_only": false
+  }
+}

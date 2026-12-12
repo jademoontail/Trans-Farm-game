@@ -1,0 +1,15 @@
+{
+  "id": "dragon",
+  "order": 50,
+  "title": "Desired form - Dragon",
+  "image": "dragon.png",
+  "film_cost": 600,
+  "run_cost": 350,
+  "duration": "permanent",
+  "requires": [],
+  "effects": {
+    "form": "Dragon",
+    "form_points": 2.5,
+    "changed_gender_only": false
+  }
+}

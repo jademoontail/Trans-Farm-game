@@ -1,0 +1,17 @@
+{
+  "id": "trans_honey_bee",
+  "order": 160,
+  "title": "Trans desired form - Honey Bee",
+  "image": "trans_honey_bee.png",
+  "film_cost": 800,
+  "run_cost": 450,
+  "duration": "permanent",
+  "requires": [
+    "honey_production_unlocked"
+  ],
+  "effects": {
+    "form": "Honey Bee",
+    "form_points": 2.5,
+    "changed_gender_only": true
+  }
+}

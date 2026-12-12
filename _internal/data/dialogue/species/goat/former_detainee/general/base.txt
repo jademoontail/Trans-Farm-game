@@ -1,0 +1,4 @@
+# One dialogue option per line. Blank lines and # comments are ignored.
+I have checked the feed and sorted the supplies.
+The next work assignment is ready.
+The feed bins are organized.

@@ -1,0 +1,70 @@
+# Editable achievement descriptions. Conditions and rewards come from security_core.ACH.
+[Not on My Watch]
+Your Security Department has proven its worth!
+
+An intruder attempting to break into Trans-Farm was successfully driven away by your defenses. Thanks to your security preparations, the criminal was forced to abandon their plans and flee.
+
+Trans-Farm is no longer an easy target!
+
+[Caught Red-Handed]
+There's a new sheriff in town!
+
+Your Security Department has successfully apprehended its first criminal. The captured intruder is now being held in your Detention Center, awaiting your decision.
+
+Review their criminal record to determine whether to turn them in for a bounty or process them through your Reconditioning Facility, if available.
+
+[Bounty Hunter]
+Your farm is becoming well known among local law enforcement!
+
+Having successfully apprehended and turned in ten criminals, Trans-Farm has earned a reputation for bringing fugitives to justice.
+
+Protecting your farm has become a profitable business of its own!
+
+[Reassigned]
+Your Detention Center has become more than just a holding area.
+
+Instead of turning this criminal in for a bounty, you chose to put them through the Reconditioning process and assign them a new purpose at Trans-Farm. Their old life is fading, and their new one begins as a loyal member of your workforce.
+
+This marks the beginning of a new path for captured intruders — one that benefits the farm in more ways than one.
+
+[New Beginnings]
+A new chapter begins at Trans-Farm!
+
+Former detainees have left their previous lives behind and become established members of the farming community.
+
+With new identities, new responsibilities and a place to call home, they are contributing to the farm's continued growth and prosperity.
+
+[Most Wanted]
+Even the most notorious criminals are no match for Trans-Farm's Security Department!
+
+After successfully capturing and turning in ten wanted fugitives, your farm has earned special recognition from law enforcement.
+
+Criminals across the region are beginning to learn that targeting Trans-Farm is a very costly mistake.
+
+[Fort Knox]
+Trans-Farm has become a fortress!
+
+With an impressive Security force, advanced surveillance systems and formidable defenses, your farm has become one of the most secure establishments in the region.
+
+Any criminal foolish enough to target Trans-Farm will quickly discover that getting inside is the least of their problems!
+
+[Maximum Security]
+Trans-Farm has achieved an unprecedented level of protection!
+
+Through extensive investment in advanced security technology, highly trained personnel and automated defenses, your Security Department has become a formidable operation.
+
+Your farm is protected around the clock by one of the most sophisticated private security networks in the region.
+
+[Untouchable]
+Not a single Credit stolen. Not a single product lost. Not a single facility damaged.
+
+Time and time again, criminals have attempted to infiltrate Trans-Farm, only to find themselves completely outmatched by its Security Department.
+
+Your reputation now precedes you. Trans-Farm is untouchable!
+
+[Crime Doesn't Pay]
+Crime certainly doesn't pay... unless you're Trans-Farm!
+
+Through successful arrests and bounty collections, your Security Department has turned a persistent threat into a profitable operation.
+
+What began as a means of protecting your farm has become a valuable source of income. Perhaps those criminals should have chosen a different line of work!

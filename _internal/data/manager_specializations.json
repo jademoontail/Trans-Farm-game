@@ -1,0 +1,269 @@
+{
+  "upgrade_base": 500,
+  "upgrade_growth": 1.5,
+  "managers": {
+    "Cow": {
+      "title": "Dairy Specialist",
+      "effects": [
+        {
+          "kind": "raw",
+          "label": "Cow Milk production",
+          "base": 10,
+          "step": 5,
+          "resource": "Cow Milk"
+        },
+        {
+          "kind": "product",
+          "label": "Cheese output",
+          "base": 10,
+          "step": 5,
+          "resource": "Cheese"
+        },
+        {
+          "kind": "happiness",
+          "label": "Cow Happiness",
+          "base": 20,
+          "step": 10
+        }
+      ]
+    },
+    "Chicken": {
+      "title": "Nesting Specialist",
+      "effects": [
+        {
+          "kind": "raw",
+          "label": "Eggs production",
+          "base": 15,
+          "step": 5,
+          "resource": "Eggs"
+        },
+        {
+          "kind": "raw",
+          "label": "Feathers production",
+          "base": 10,
+          "step": 5,
+          "resource": "Feathers"
+        },
+        {
+          "kind": "raw",
+          "label": "Chicken Milk production",
+          "base": 10,
+          "step": 5,
+          "resource": "Chicken Milk"
+        },
+        {
+          "kind": "happiness",
+          "label": "Chicken Happiness",
+          "base": 20,
+          "step": 10
+        }
+      ]
+    },
+    "Dragon": {
+      "title": "Draconic Industry",
+      "effects": [
+        {
+          "kind": "raw",
+          "label": "Scales production",
+          "base": 15,
+          "step": 5,
+          "resource": "Scales"
+        },
+        {
+          "kind": "raw",
+          "label": "Dragon Milk production",
+          "base": 10,
+          "step": 5,
+          "resource": "Dragon Milk"
+        },
+        {
+          "kind": "raw",
+          "label": "Eggs production",
+          "base": 15,
+          "step": 5,
+          "resource": "Eggs"
+        },
+        {
+          "kind": "product",
+          "label": "Jewelry output",
+          "base": 10,
+          "step": 5,
+          "resource": "Jewelry"
+        },
+        {
+          "kind": "happiness",
+          "label": "Dragon Happiness",
+          "base": 20,
+          "step": 10
+        }
+      ]
+    },
+    "Sheep": {
+      "title": "Textile Specialist",
+      "effects": [
+        {
+          "kind": "raw",
+          "label": "Wool production",
+          "base": 15,
+          "step": 5,
+          "resource": "Wool"
+        },
+        {
+          "kind": "raw",
+          "label": "Sheep Milk production",
+          "base": 10,
+          "step": 5,
+          "resource": "Sheep Milk"
+        },
+        {
+          "kind": "product",
+          "label": "Sweater output",
+          "base": 10,
+          "step": 5,
+          "resource": "Sweater"
+        },
+        {
+          "kind": "happiness",
+          "label": "Sheep Happiness",
+          "base": 20,
+          "step": 10
+        }
+      ]
+    },
+    "Demon": {
+      "title": "Infernal Productivity",
+      "effects": [
+        {
+          "kind": "man_milk",
+          "label": "Base Man Milk per male Farmhand",
+          "base": 2,
+          "step": 1
+        },
+        {
+          "kind": "raw",
+          "label": "Demon Milk production",
+          "base": 10,
+          "step": 5,
+          "resource": "Demon Milk"
+        },
+        {
+          "kind": "product",
+          "label": "Protein Shake output",
+          "base": 10,
+          "step": 5,
+          "resource": "Protein Shake"
+        },
+        {
+          "kind": "happiness",
+          "label": "Demon Happiness",
+          "base": 20,
+          "step": 10
+        }
+      ]
+    },
+    "Honey Bee": {
+      "title": "Queen of the Hive",
+      "effects": [
+        {
+          "kind": "raw",
+          "label": "Honey production",
+          "base": 15,
+          "step": 5,
+          "resource": "Honey",
+          "all_species": true
+        },
+        {
+          "kind": "ingredient",
+          "label": "Honey ingredient recipes",
+          "base": 10,
+          "step": 5,
+          "resource": "Honey"
+        },
+        {
+          "kind": "raw",
+          "label": "Honey production with a Hive built",
+          "base": 10,
+          "step": 5,
+          "resource": "Honey",
+          "requires_hive": true,
+          "all_species": true
+        },
+        {
+          "kind": "happiness",
+          "label": "Honey Bee Happiness",
+          "base": 50,
+          "step": 10
+        }
+      ]
+    },
+    "Sheep Dog": {
+      "title": "Farm Morale Officer",
+      "effects": [
+        {
+          "kind": "farm_happiness",
+          "label": "All non-Drone Happiness",
+          "base": 5,
+          "step": 1
+        },
+        {
+          "kind": "species_happiness_pct",
+          "label": "Sheep Dog Happiness",
+          "base": 5,
+          "step": 2
+        },
+        {
+          "kind": "raw",
+          "label": "Labor production",
+          "base": 15,
+          "step": 5,
+          "resource": "Labor"
+        },
+        {
+          "kind": "raw",
+          "label": "Dog Milk production",
+          "base": 10,
+          "step": 5,
+          "resource": "Dog Milk"
+        }
+      ]
+    },
+    "Bimbosian": {
+      "title": "Intergalactic Industry",
+      "effects": [
+        {
+          "kind": "raw",
+          "label": "Alien Milk production",
+          "base": 15,
+          "step": 5,
+          "resource": "Alien Milk"
+        },
+        {
+          "kind": "product",
+          "label": "Alien Cheese output",
+          "base": 10,
+          "step": 5,
+          "resource": "Alien Cheese"
+        },
+        {
+          "kind": "crop",
+          "label": "Bimberry harvest yield",
+          "base": 10,
+          "step": 5,
+          "resource": "Bimberry"
+        },
+        {
+          "kind": "charge",
+          "label": "Fabricator recharge",
+          "base": 10,
+          "step": 5
+        },
+        {
+          "kind": "happiness",
+          "label": "Bimbosian Happiness",
+          "base": 30,
+          "step": 10
+        }
+      ]
+    }
+  }
+}

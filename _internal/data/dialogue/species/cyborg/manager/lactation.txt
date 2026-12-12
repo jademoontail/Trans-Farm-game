@@ -1,0 +1,4 @@
+# One dialogue option per line. Blank lines and # comments are ignored.
+Biological production systems online. Maintenance scheduled.
+My chassis is predominantly mechanical. Certain components remain organic.
+Human Milk production is proceeding within specifications.

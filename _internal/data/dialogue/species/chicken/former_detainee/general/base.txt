@@ -1,0 +1,4 @@
+# One dialogue option per line. Blank lines and # comments are ignored.
+I checked the nesting boxes. All set for the next round.
+The next work assignment is ready.
+The feather collection bins are ready.

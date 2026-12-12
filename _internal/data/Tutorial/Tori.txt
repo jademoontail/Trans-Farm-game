@@ -1,0 +1,103 @@
+﻿# Tori | Trans-Farm
+# Keep each [section] line unchanged. Edit the title below it and the dialogue beneath that.
+# In Welcome and Replay, put --- on its own line to start another page.
+# Save as UTF-8 and reopen the tutorial. Keep each page brief so it fits.
+
+[Welcome]
+Welcome to Trans Farm!
+Hey! I am 2-Torial, you can call me Tori! Welcome to the Trans Farm Demo! A slightly kinky transformation themed farming idle game!
+---
+Currently made entirely from AI from the ideas of my Creator! Now it wont be like this forever, the full release will be made entirely by human hands!
+---
+Aside from some coding work, but all art and music will be made by people!
+---
+This game is for adults only for subject matter inferred! Enjoy responsibly!
+Now lets get on with the Tutorial!
+
+[Replay]
+Hello again!
+Need a refresher or just looking to see a cute bot again? Here we go!
+
+[Time and pause]
+Time and pause
+First up, the farm clock! Press Space to pause or resume. This tour pauses the clock for you. Use Options to save, load or replay the tour.
+
+[Farm resources]
+Farm resources
+Here’s your stash of TF Serum and credits! Product totals show what you have stored. The rate beneath each product shows how quickly it accumulates.
+
+[Your character]
+Your character
+Use the player slot to set up your character. Once you have a character, check their production and happiness here. Click their portrait to harvest.
+
+[Willing volunteers]
+Willing volunteers
+Let’s meet the volunteers! Click a portrait to see their story and preferences. If the list is empty, wait for the next day or use your weekly reshuffle.
+
+[Desired gender and form]
+Desired gender and form
+Choosing a desired gender that differs from the original grants +50 Happiness. Matching the Desired Form adds another +50. Both bonuses can apply together.
+
+[Weekly reshuffle]
+Weekly reshuffle
+Replace the available volunteers once per week. Recruit anyone you want to keep before reshuffling.
+
+[Housing]
+Housing
+Room for one more? Check for a free apartment slot before recruiting. Expand housing in Upgrades. Hives house Honey Bees and Drone Warehouses house Latex Drones first.
+
+[Transformation Barn]
+Transformation Barn
+Select a volunteer, choose a form and a resulting gender, then review the bonus. Leave both gender boxes clear to keep the original when allowed. Confirming a hire costs one TF Serum.
+
+[Farmhand residents]
+Farmhand residents
+Meet your crew! New Farmhands appear here. Click a portrait to harvest, or use the card to chat and give gifts. Scroll through the roster to find other residents.
+
+[Supply]
+Supply
+Running low on TF Serum? Stock up here! Check the next price before spending credits, then return to the Barn to recruit.
+
+[Upgrades]
+Upgrades
+Research new systems and expand your farm. Look here for more housing when the apartment indicator is full.
+
+[Jobs]
+Jobs
+Assign eligible Farmhands to available work. Research can unlock more jobs, including Fabricator Operator.
+
+[Managers]
+Managers
+Review manager costs and abilities. Hire a manager to help automate work for their species.
+
+[Items]
+Items
+Review available items and their effects. Use a resident’s Give button to choose a gift for that Farmhand.
+
+[Sell]
+Sell
+Turn stored products into credits. Keep enough materials for the recipes and research you plan to use.
+
+[Hire]
+Hire
+Open Hire to review the available Bimbosian offers from the Mothership.
+
+[Farm Plots]
+Farm Plots
+Choose seeds, plant them in available plots and harvest mature crops for sale or crafting.
+
+[Fabricator basic]
+Fabricator
+Select a recipe, load ingredients and collect the finished item from the chamber. Each craft uses one of five daily uses. Both meters refill at the start of the next day.
+
+[Fabricator upgraded]
+Fabricator
+Select a recipe, load ingredients and collect the finished item from the chamber. Charge builds over time and each recipe spends its listed cost. Five lights represent 240 charge. You can store more.
+
+[Farm journal]
+Farm journal
+One last tip! Your journal keeps track of discoveries, products and research. Replay this tour anytime from Options → Guided Tutorial.
+
+[Farewell]
+You’re ready!
+Well thats all for now! Now lets get on to farming!

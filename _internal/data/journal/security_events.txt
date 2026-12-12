@@ -1,0 +1,28 @@
+# Editable event narration and Journal descriptions.
+[Intruders]
+Your farm's growing success has begun to attract unwanted attention.
+
+Several frightened farmhands have reported seeing suspicious figures lurking around the property after dark. It appears that someone has taken an interest in more than just your farm's products.
+
+To protect your farmhands, valuable resources and equipment, you can now establish your own Security Department.
+
+You have one full day to prepare before potential robberies begin. Assign guards, improve your defenses and keep your farm safe!
+
+[A call from Beyond]
+An unexpected transmission interrupts your farm's daily operations. A mysterious alien woman appears on the screen, introducing herself as Queen Xilarxia of the Bimbosian Empire.
+
+Ten years ago, a genetic experiment intended to enhance the beauty of Bimbosian females inadvertently transformed their entire male population into females. Since then, their civilization has been deprived of one of its favorite delicacies: Man Milk.
+
+Having discovered Trans-Farm's growing production, the Queen proposes an interplanetary trade agreement. In exchange, she offers to join your farm as a Manager and share her people's transformation genetics and advanced technology.
+
+[Queen Xilarxia greeting]
+Greetings, Earthling! We come in peace! We have traveled across the stars in search of a most precious commodity. Perhaps we could arrange a mutually beneficial trade?
+
+[First Robbery Attempt]
+Under the cover of darkness, intruders have attempted to break into Trans-Farm!
+
+Your farm's growing reputation has attracted criminals looking to steal valuable products, Credits and equipment.
+
+Your Security Guards will respond according to your selected Security policy and available Security Points.
+
+The results of their efforts will be recorded in your end-of-day report. Make sure your defenses are prepared for future attempts!

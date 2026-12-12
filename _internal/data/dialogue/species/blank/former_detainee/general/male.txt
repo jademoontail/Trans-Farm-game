@@ -1,0 +1,4 @@
+# One dialogue option per line. Blank lines and # comments are ignored.
+My work record is up to date.
+Blank designation confirmed. Ready for today’s tasks.
+I remember another name, but my Blank designation is all I need.

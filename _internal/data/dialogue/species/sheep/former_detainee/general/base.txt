@@ -1,0 +1,4 @@
+# One dialogue option per line. Blank lines and # comments are ignored.
+The wool has been sorted and bundled.
+The next work assignment is ready.
+The wool collection is ready for processing.
