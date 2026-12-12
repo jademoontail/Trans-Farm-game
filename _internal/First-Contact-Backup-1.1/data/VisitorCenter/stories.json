@@ -1,0 +1,331 @@
+{
+  "commissions": {
+    "10-Metal": {
+      "art_prefix": ""
+    },
+    "03-SIN": {
+      "requires": [
+        "10-Metal"
+      ],
+      "art_prefix": "sin-"
+    },
+    "tour": {
+      "art_prefix": "tour-",
+      "requires": [
+        "03-SIN",
+        "10-Metal"
+      ],
+      "delay": 3,
+      "quantity": 3
+    },
+    "09-WOOL": {
+      "art_prefix": "wool-",
+      "farmhand": "Sheep"
+    }
+  },
+  "magazines": {
+    "10-Metal": {
+      "title": "Metal",
+      "requires_commissions": [
+        "10-Metal"
+      ],
+      "bonuses": {
+        "guests": 1,
+        "species": "Goat",
+        "species_chance": 0.25,
+        "female_chance": 0.25,
+        "opposite_gender_chance": 0,
+        "daily_volunteers": 0
+      },
+      "production": {
+        "species": "Goat",
+        "raw": [
+          "Goat Milk"
+        ],
+        "crafted": [
+          "Goat Cheese"
+        ],
+        "percent": 10
+      }
+    },
+    "03-SIN": {
+      "title": "SIN",
+      "requires_commissions": [
+        "03-SIN"
+      ],
+      "bonuses": {
+        "guests": 1,
+        "species": "Demon",
+        "species_chance": 0.25,
+        "female_chance": 0.25,
+        "opposite_gender_chance": 0,
+        "daily_volunteers": 0
+      },
+      "production": {
+        "species": "Demon",
+        "raw": [
+          "Demon Milk"
+        ],
+        "crafted": [
+          "Demonic Cheese"
+        ],
+        "percent": 10
+      }
+    },
+    "03-SIN-2": {
+      "title": "SIN 2",
+      "requires_commissions": [
+        "03-SIN"
+      ],
+      "delay": 3,
+      "bonuses": {
+        "guests": 2,
+        "species": "Demon",
+        "species_chance": 0.5,
+        "female_chance": 0.5,
+        "opposite_gender_chance": 0,
+        "daily_volunteers": 0
+      },
+      "performer": "Vesper Vespera",
+      "production": {
+        "species": "Demon",
+        "raw": [
+          "Demon Milk"
+        ],
+        "crafted": [
+          "Demonic Cheese"
+        ],
+        "percent": 20
+      },
+      "concert_sale_percent": 25,
+      "concert_products": [
+        "Demon Milk",
+        "Demonic Cheese"
+      ]
+    },
+    "10-Metal-2": {
+      "title": "Metal 2",
+      "requires_commissions": [
+        "tour"
+      ],
+      "delay": 1,
+      "bonuses": {
+        "guests": 2,
+        "species": "Goat",
+        "species_chance": 0.5,
+        "female_chance": 0.5,
+        "opposite_gender_chance": 0,
+        "daily_volunteers": 0
+      },
+      "performer": "Can Crushers",
+      "production": {
+        "species": "Goat",
+        "raw": [
+          "Goat Milk"
+        ],
+        "crafted": [
+          "Goat Cheese"
+        ],
+        "percent": 20
+      },
+      "concert_sale_percent": 25,
+      "concert_products": [
+        "Goat Milk",
+        "Goat Cheese"
+      ]
+    },
+    "01-Mister-To-Miss": {
+      "title": "Mister to Miss",
+      "bonuses": {
+        "guests": 1,
+        "female_chance": 0.25,
+        "opposite_gender_chance": 0,
+        "daily_volunteers": 1
+      },
+      "production": {
+        "species": "Human",
+        "raw": [
+          "Human Milk"
+        ],
+        "crafted": [
+          "Human Milk Cheese"
+        ],
+        "percent": 10
+      }
+    },
+    "02-Cow-Belle-Monthly": {
+      "title": "Cow Belle Monthly",
+      "bonuses": {
+        "guests": 1,
+        "female_chance": 0.25,
+        "opposite_gender_chance": 0,
+        "daily_volunteers": 0,
+        "species": "Cow",
+        "species_chance": 0.25
+      },
+      "production": {
+        "species": "Cow",
+        "raw": [
+          "Cow Milk"
+        ],
+        "crafted": [
+          "Cheese"
+        ],
+        "percent": 10
+      }
+    },
+    "04-HIVE": {
+      "title": "HIVE",
+      "bonuses": {
+        "guests": 1,
+        "female_chance": 0.25,
+        "opposite_gender_chance": 0,
+        "daily_volunteers": 0,
+        "species": "Honey Bee",
+        "species_chance": 0.25
+      },
+      "production": {
+        "species": "Honey Bee",
+        "raw": [
+          "Honey"
+        ],
+        "crafted": [],
+        "percent": 10
+      },
+      "unlock": {
+        "resident": "Honey Bee"
+      }
+    },
+    "05-Conspiracy": {
+      "title": "Conspiracy",
+      "bonuses": {
+        "guests": 1,
+        "female_chance": 0.25,
+        "opposite_gender_chance": 0,
+        "daily_volunteers": 0,
+        "species": "Bimbosian",
+        "species_chance": 0.25
+      },
+      "production": {
+        "species": "Bimbosian",
+        "raw": [
+          "Alien Milk"
+        ],
+        "crafted": [
+          "Alien Cheese"
+        ],
+        "percent": 10
+      },
+      "unlock": {
+        "stored_man_milk_over": 500
+      },
+      "queen_required_for_species_production": true
+    },
+    "06-Science": {
+      "title": "Science",
+      "bonuses": {
+        "guests": 1,
+        "female_chance": 0,
+        "opposite_gender_chance": 0.25,
+        "daily_volunteers": 0,
+        "species": "Latex Drone",
+        "species_chance": 0.25
+      },
+      "production": {
+        "species": "Latex Drone",
+        "raw": [
+          "Drone Nutritional Fluid"
+        ],
+        "crafted": [
+          "Drone Nutritional Block"
+        ],
+        "percent": 10
+      },
+      "unlock": {
+        "resident": "Latex Drone",
+        "research": "farm_drone_unlocked"
+      }
+    },
+    "07-DnD": {
+      "title": "DnD",
+      "bonuses": {
+        "guests": 1,
+        "female_chance": 0.25,
+        "opposite_gender_chance": 0,
+        "daily_volunteers": 0,
+        "species": "Dragon",
+        "species_chance": 0.25
+      },
+      "production": {
+        "species": "Dragon",
+        "raw": [
+          "Dragon Milk",
+          "Eggs",
+          "Scales"
+        ],
+        "crafted": [
+          "Draconic Cheese",
+          "Jewelry"
+        ],
+        "percent": 10
+      },
+      "unlock": {
+        "resident": "Dragon"
+      }
+    },
+    "08-FETCH": {
+      "title": "FETCH",
+      "bonuses": {
+        "guests": 1,
+        "female_chance": 0,
+        "opposite_gender_chance": 0.25,
+        "daily_volunteers": 0,
+        "species": "Sheep Dog",
+        "species_chance": 0.25
+      },
+      "production": {
+        "species": "Sheep Dog",
+        "raw": [
+          "Dog Milk"
+        ],
+        "crafted": [
+          "Canine Cheese"
+        ],
+        "percent": 10
+      },
+      "unlock": {
+        "resident": "Sheep Dog"
+      }
+    },
+    "09-WOOL": {
+      "title": "WOOL",
+      "requires_commissions": [
+        "09-WOOL"
+      ],
+      "delay": 3,
+      "bonuses": {
+        "species": "Sheep",
+        "species_chance": 0.25,
+        "female_chance": 0.25,
+        "wool": 10,
+        "revenue": 10,
+        "royalties": 10
+      }
+    },
+    "09-WOOL-2": {
+      "title": "WOOL 2",
+      "requires_commissions": [
+        "09-WOOL"
+      ],
+      "delay": 10,
+      "bonuses": {
+        "species": "Sheep",
+        "species_chance": 0.2875,
+        "female_chance": 0.2875,
+        "wool": 11.5,
+        "revenue": 11.5,
+        "royalties": 11.5
+      }
+    }
+  }
+}

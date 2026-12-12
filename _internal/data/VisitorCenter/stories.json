@@ -198,28 +198,20 @@
     },
     "05-Conspiracy": {
       "title": "Conspiracy",
-      "bonuses": {
-        "guests": 1,
-        "female_chance": 0.25,
-        "opposite_gender_chance": 0,
-        "daily_volunteers": 0,
-        "species": "Bimbosian",
-        "species_chance": 0.25
-      },
-      "production": {
-        "species": "Bimbosian",
-        "raw": [
-          "Alien Milk"
-        ],
-        "crafted": [
-          "Alien Cheese"
-        ],
-        "percent": 10
-      },
       "unlock": {
         "stored_man_milk_over": 500
       },
-      "queen_required_for_species_production": true
+      "bonuses": {},
+      "production": {
+        "raw": [
+          "Man Milk"
+        ],
+        "percent": 10,
+        "all_species": true
+      },
+      "sale_percent": {
+        "Man Milk": 10
+      }
     },
     "06-Science": {
       "title": "Science",
@@ -326,6 +318,31 @@
         "revenue": 11.5,
         "royalties": 11.5
       }
+    },
+    "05-Conspiracy-2": {
+      "title": "Conspiracy! 2",
+      "bonuses": {
+        "guests": 1,
+        "female_chance": 0.25,
+        "opposite_gender_chance": 0,
+        "daily_volunteers": 0,
+        "species": "Bimbosian",
+        "species_chance": 0.25
+      },
+      "production": {
+        "species": "Bimbosian",
+        "raw": [
+          "Alien Milk"
+        ],
+        "crafted": [
+          "Alien Cheese"
+        ],
+        "percent": 10
+      },
+      "unlock": {
+        "contact_delay": 1
+      },
+      "queen_required_for_species_production": true
     }
   }
 }
