@@ -1,0 +1,63 @@
+{
+  "hire_credits": 1000,
+  "manager": {
+    "human_name": "Michael",
+    "human_gender": "Male",
+    "animal_name": "Rain",
+    "animal_gender": "Female",
+    "form": "Latex Wolf",
+    "is_trans": true,
+    "is_therian": true,
+    "manager_only": false,
+    "human_portrait": "Manager/Human/manager_latex_wolf_human.png",
+    "animal_portrait": "Manager/Animal/manager_latex_wolf_animal.png",
+    "auto_sell": [
+      "Labor",
+      "Drone Nutritional Fluid"
+    ]
+  },
+  "specialization": {
+    "title": "Drone Operations Specialist",
+    "effects": [
+      {
+        "kind": "drone_output",
+        "label": "Drone and Wolf output",
+        "base": 10,
+        "step": 5
+      },
+      {
+        "kind": "raw",
+        "resource": "Drone Nutritional Fluid",
+        "label": "Nutritional Fluid production",
+        "base": 10,
+        "step": 5,
+        "all_species": true
+      },
+      {
+        "kind": "product",
+        "resource": "Drone Nutritional Block",
+        "label": "Nutritional Block output",
+        "base": 10,
+        "step": 5
+      }
+    ]
+  },
+  "dialogue": {
+    "general": [
+      "Thank you for working with me on a more custom transformation. Rain suits me much better than Michael ever did.",
+      "I wanted the sleek latex form without giving up my personality. You made that possible, and I appreciate it.",
+      "The Drones are remarkably efficient. I can help organize their work and get even more out of their efforts.",
+      "They like routines. I like making those routines work better. We make a surprisingly good team.",
+      "I'm a Latex Wolf, not a Drone. I can make my own decisions, and I rather enjoy being able to improvise.",
+      "You can leave the Drone production schedules to me. I'll make sure everything runs smoothly.",
+      "Sometimes the Drones take instructions a little too literally. That's where having a manager with a bit of imagination helps.",
+      "I still have my own opinions, hobbies, and sense of humor. The new body hasn't changed that."
+    ],
+    "lactation": [
+      "Now that Drone Lactation is researched, I need to be milked just like the others. I'll put myself on the schedule too.",
+      "Nutritional Fluid production is running smoothly. I contribute my share alongside the Drones, naturally.",
+      "I may have a different form, but my Nutritional Fluid is compatible with the Drone processing equipment.",
+      "I've adjusted our milking schedule to account for my own production. A good manager shouldn't exempt herself from the work."
+    ]
+  }
+}

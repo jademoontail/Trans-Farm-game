@@ -1,0 +1,4 @@
+# One dialogue option per line. Blank lines and # comments are ignored.
+The honey stores are organized and ready.
+The next work assignment is ready.
+The hive work schedule is ready.

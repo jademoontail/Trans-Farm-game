@@ -1,0 +1,15 @@
+{
+  "id": "chicken",
+  "order": 20,
+  "title": "Desired form - Chicken",
+  "image": "chicken.png",
+  "film_cost": 450,
+  "run_cost": 275,
+  "duration": "permanent",
+  "requires": [],
+  "effects": {
+    "form": "Chicken",
+    "form_points": 2.5,
+    "changed_gender_only": false
+  }
+}

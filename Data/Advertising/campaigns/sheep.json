@@ -1,0 +1,15 @@
+{
+  "id": "sheep",
+  "order": 30,
+  "title": "Desired form - Sheep",
+  "image": "sheep.png",
+  "film_cost": 500,
+  "run_cost": 300,
+  "duration": "permanent",
+  "requires": [],
+  "effects": {
+    "form": "Sheep",
+    "form_points": 2.5,
+    "changed_gender_only": false
+  }
+}

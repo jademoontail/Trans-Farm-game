@@ -1,0 +1,15 @@
+{
+  "id": "trans_goat",
+  "order": 130,
+  "title": "Trans desired form - Goat",
+  "image": "trans_goat.png",
+  "film_cost": 650,
+  "run_cost": 375,
+  "duration": "permanent",
+  "requires": [],
+  "effects": {
+    "form": "Goat",
+    "form_points": 2.5,
+    "changed_gender_only": true
+  }
+}

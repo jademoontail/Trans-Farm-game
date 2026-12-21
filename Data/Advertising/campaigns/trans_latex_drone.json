@@ -1,0 +1,17 @@
+{
+  "id": "trans_latex_drone",
+  "order": 170,
+  "title": "Trans desired form - Latex Drone",
+  "image": "trans_latex_drone.png",
+  "film_cost": 850,
+  "run_cost": 475,
+  "duration": "permanent",
+  "requires": [
+    "farm_drone_unlocked"
+  ],
+  "effects": {
+    "form": "Latex Drone",
+    "form_points": 2.5,
+    "changed_gender_only": true
+  }
+}

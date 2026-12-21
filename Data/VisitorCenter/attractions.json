@@ -1,0 +1,23 @@
+[
+ ["Farm walk","","",0,""],
+ ["Dairy barn","Cow","Cow Milk",0,""],
+ ["Hive tour & honey tasting","Honey Bee","Honey",0,"honey_production_unlocked"],
+ ["Dragon encounter","Dragon",["Dragon Milk","Eggs","Scales","Dragon Peppers"],0,""],
+ ["Wool workshop","Sheep",["Wool","Sheep Milk"],0,""],
+ ["Chicken coop","Chicken",["Chicken Milk","Eggs","Feathers"],0,""],
+ ["Goat paddock","Goat","Goat Milk",0,""],
+ ["Infernal encounters","Demon",["Demon Milk","Succuberries"],0,""],
+ ["Sheepdog show","Sheep Dog","Dog Milk",0,"sheep_dogs_unlocked"],
+ ["Drone demonstration","Latex Drone","Drone Nutritional Fluid",0,"farm_drone_unlocked"],
+ ["Alien embassy","Bimbosian",["Alien Milk","Bimberries"],0,""],
+ ["Harvest trail","","",0,"farm_plot_unlocked"],
+ ["Guided farm tour","","",0,""],
+ ["Heavy Petting Zoo","Cow","Cow Milk",450,""],
+ ["From the Tap · Man Milk","Human","Man Milk",600,"man_milk_unlocked"],
+ ["From the Tap · Cow","Cow","Cow Milk",350,""],
+ ["From the Tap · Goat","Goat","Goat Milk",350,""],
+ ["From the Tap · Sheep","Sheep","Sheep Milk",350,""],
+ ["From the Tap · Demon","Demon","Demon Milk",450,""],
+ ["From the Tap · Dragon","Dragon","Dragon Milk",450,""],
+ ["From the Tap · Alien","Bimbosian","Alien Milk",500,""]
+]

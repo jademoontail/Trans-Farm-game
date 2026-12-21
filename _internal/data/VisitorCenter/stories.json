@@ -4,9 +4,6 @@
       "art_prefix": ""
     },
     "03-SIN": {
-      "requires": [
-        "10-Metal"
-      ],
       "art_prefix": "sin-"
     },
     "tour": {
@@ -19,8 +16,27 @@
       "quantity": 3
     },
     "09-WOOL": {
-      "art_prefix": "wool-",
-      "farmhand": "Sheep"
+      "art_prefix": "wool-"
+    },
+    "request-beyond": {
+      "art_prefix": "nova-",
+      "quantity": 1
+    },
+    "daisy": {
+      "art_prefix": "daisy-",
+      "quantity": 1
+    },
+    "amber": {
+      "art_prefix": "amber-",
+      "quantity": 1
+    },
+    "bear": {
+      "art_prefix": "bear-",
+      "quantity": 1
+    },
+    "valeria": {
+      "art_prefix": "valeria-",
+      "quantity": 1
     }
   },
   "magazines": {
@@ -138,19 +154,9 @@
       "title": "Mister to Miss",
       "bonuses": {
         "guests": 1,
-        "female_chance": 0.25,
-        "opposite_gender_chance": 0,
+        "female_chance": 0,
+        "opposite_gender_chance": 0.25,
         "daily_volunteers": 1
-      },
-      "production": {
-        "species": "Human",
-        "raw": [
-          "Human Milk"
-        ],
-        "crafted": [
-          "Human Milk Cheese"
-        ],
-        "percent": 10
       }
     },
     "02-Cow-Belle-Monthly": {
@@ -172,7 +178,11 @@
           "Cheese"
         ],
         "percent": 10
-      }
+      },
+      "requires_commissions": [
+        "daisy"
+      ],
+      "delay": 1
     },
     "04-HIVE": {
       "title": "HIVE",
@@ -194,7 +204,11 @@
       },
       "unlock": {
         "resident": "Honey Bee"
-      }
+      },
+      "requires_commissions": [
+        "amber"
+      ],
+      "delay": 1
     },
     "05-Conspiracy": {
       "title": "Conspiracy",
@@ -263,14 +277,18 @@
       },
       "unlock": {
         "resident": "Dragon"
-      }
+      },
+      "requires_commissions": [
+        "valeria"
+      ],
+      "delay": 1
     },
     "08-FETCH": {
       "title": "FETCH",
       "bonuses": {
         "guests": 1,
         "female_chance": 0,
-        "opposite_gender_chance": 0.25,
+        "opposite_gender_chance": 0,
         "daily_volunteers": 0,
         "species": "Sheep Dog",
         "species_chance": 0.25
@@ -287,7 +305,11 @@
       },
       "unlock": {
         "resident": "Sheep Dog"
-      }
+      },
+      "requires_commissions": [
+        "bear"
+      ],
+      "delay": 1
     },
     "09-WOOL": {
       "title": "WOOL",
@@ -343,6 +365,121 @@
         "contact_delay": 1
       },
       "queen_required_for_species_production": true
+    },
+    "10-Metal-3": {
+      "title": "Metal 3",
+      "requires_commissions": [
+        "tour"
+      ],
+      "delay": 8,
+      "bonuses": {
+        "guests": 2.3,
+        "species": "Goat",
+        "species_chance": 0.575,
+        "female_chance": 0.575,
+        "opposite_gender_chance": 0,
+        "daily_volunteers": 0
+      },
+      "performer": "Can Crushers",
+      "production": {
+        "species": "Goat",
+        "raw": [
+          "Goat Milk"
+        ],
+        "crafted": [
+          "Goat Cheese"
+        ],
+        "percent": 23
+      },
+      "concert_sale_percent": 28.75,
+      "concert_products": [
+        "Goat Milk",
+        "Goat Cheese"
+      ],
+      "issue_number": 3,
+      "metal_guest_roll": true
+    },
+    "05-Conspiracy-3": {
+      "title": "CONSPIRACY! 3",
+      "issue_number": 3,
+      "requires_commissions": [
+        "request-beyond"
+      ],
+      "delay": 7,
+      "bonuses": {
+        "guests": 2,
+        "revenue": 15,
+        "species": "Bimbosian",
+        "species_chance": 0.4,
+        "female_chance": 0.4
+      },
+      "production": {
+        "raw": [
+          "Man Milk"
+        ],
+        "percent": 15,
+        "all_species": true
+      }
+    },
+    "10-Metal-4": {
+      "title": "Metal 4",
+      "requires_commissions": [
+        "tour"
+      ],
+      "delay": 38,
+      "bonuses": {
+        "guests": 2.645,
+        "species": "Goat",
+        "species_chance": 0.66125,
+        "female_chance": 0.66125,
+        "opposite_gender_chance": 0.0,
+        "daily_volunteers": 0
+      },
+      "performer": "Can Crushers",
+      "production": {
+        "species": "Goat",
+        "raw": [
+          "Goat Milk"
+        ],
+        "crafted": [
+          "Goat Cheese"
+        ],
+        "percent": 26.45
+      },
+      "concert_sale_percent": 33.0625,
+      "concert_products": [
+        "Goat Milk",
+        "Goat Cheese"
+      ],
+      "issue_number": 4,
+      "metal_guest_roll": true
+    },
+    "06-Science-2": {
+      "title": "Science! Issue 02 — Bimbocop",
+      "series": "06-Science",
+      "issue": 2,
+      "delay": 3,
+      "bonuses": {
+        "guests": 1,
+        "female_chance": 0.25,
+        "species": "Latex Drone",
+        "species_chance": 0.25
+      },
+      "production": {
+        "species": "Latex Drone",
+        "raw": [
+          "Drone Nutritional Fluid"
+        ],
+        "crafted": [
+          "Drone Nutritional Block"
+        ],
+        "percent": 15
+      },
+      "unlock": {
+        "bimbocop": true
+      },
+      "security_percent": 15,
+      "bounty_percent": 10
     }
   }
 }

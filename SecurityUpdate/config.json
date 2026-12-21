@@ -1,0 +1,17 @@
+{
+  "exclusive_species": {
+    "Blank": {
+      "production_parent": "Latex Drone",
+      "requires_flags": [
+        "farm_drone_unlocked"
+      ],
+      "research_credits": 5000,
+      "gender": [
+        "Male",
+        "Female"
+      ],
+      "standard_serum": 0,
+      "reconditioning_serum": 1
+    }
+  }
+}

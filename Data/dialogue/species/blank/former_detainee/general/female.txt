@@ -1,0 +1,4 @@
+# One dialogue option per line. Blank lines and # comments are ignored.
+Today’s production schedule is all set.
+Blank designation confirmed. Today’s work list is ready.
+I remember being a man for a moment. Hm! I have always been a female Blank, haven’t I?

@@ -1,0 +1,4 @@
+# One dialogue option per line. Blank lines and # comments are ignored.
+The scale collection bins have been sorted.
+The next work assignment is ready.
+The scale collection trays are prepared.

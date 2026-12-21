@@ -1,0 +1,17 @@
+{
+  "id": "intergalactic_sale",
+  "order": 220,
+  "title": "Intergalactic sale",
+  "image": "intergalactic_sale.png",
+  "film_cost": 750,
+  "run_cost": 150,
+  "duration": "weekly",
+  "requires": [
+    "man_milk_unlocked",
+    "bimbosian_contact_unlocked"
+  ],
+  "effects": {
+    "product": "Man Milk",
+    "price_bonus": 3
+  }
+}

@@ -1,0 +1,2 @@
+# One dialogue option per line. Blank lines and # comments are ignored.
+The perimeter is clear. I know every corner of the farm.

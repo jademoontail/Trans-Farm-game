@@ -1,0 +1,4 @@
+# One dialogue option per line. Blank lines and # comments are ignored.
+Inventory scan complete. Farm operations remain on schedule.
+The next work assignment is ready.
+Farm inventory scan complete.

@@ -1,0 +1,5 @@
+# One dialogue option per line. Blank lines and # comments are ignored.
+The barn is clean and the stock is accounted for.
+The next work assignment is ready.
+The milk storage area has been checked.
+The barn is ready for the next shift.

@@ -1,0 +1,4 @@
+# One dialogue option per line. Blank lines and # comments are ignored.
+Another job finished. Nothing left to report.
+The next work assignment is ready.
+My work schedule is complete. The evening shift is next.

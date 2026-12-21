@@ -1,0 +1,4 @@
+# One dialogue option per line. Blank lines and # comments are ignored.
+Task queue synchronized. Production status nominal.
+The next work assignment is ready.
+Inventory check complete. Next assignment ready.

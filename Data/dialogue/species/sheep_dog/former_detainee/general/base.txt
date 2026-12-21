@@ -1,0 +1,4 @@
+# One dialogue option per line. Blank lines and # comments are ignored.
+I have helped organize the farmhands’ work for today.
+The next work assignment is ready.
+I have organized the work area for the other farmhands.

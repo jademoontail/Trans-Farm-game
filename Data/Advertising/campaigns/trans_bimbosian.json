@@ -1,0 +1,17 @@
+{
+  "id": "trans_bimbosian",
+  "order": 180,
+  "title": "Trans desired form - Bimbosian",
+  "image": "trans_bimbosian.png",
+  "film_cost": 900,
+  "run_cost": 500,
+  "duration": "permanent",
+  "requires": [
+    "manager:Bimbosian"
+  ],
+  "effects": {
+    "form": "Bimbosian",
+    "form_points": 2.5,
+    "changed_gender_only": true
+  }
+}

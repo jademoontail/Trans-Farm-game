@@ -1,0 +1,18 @@
+{
+  "id": "boobees",
+  "order": 240,
+  "title": "Fresh Honey straight from the BooBees",
+  "image": "boobees.png",
+  "film_cost": 750,
+  "run_cost": 250,
+  "duration": "permanent",
+  "requires": [
+    "honey_production_unlocked"
+  ],
+  "effects": {
+    "product": "Honey",
+    "price_bonus": 2,
+    "form": "Honey Bee",
+    "form_points": 1.25
+  }
+}

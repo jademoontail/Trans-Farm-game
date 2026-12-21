@@ -96,7 +96,7 @@ Select a recipe, load ingredients and collect the finished item from the chamber
 
 [Farm journal]
 Farm journal
-One last tip! Your journal keeps track of discoveries, products and research. Replay this tour anytime from Options → Guided Tutorial.
+One last tip! Your journal keeps track of discoveries, products and research. Replay this tour anytime from Options → Tori Tutorial Game Start.
 
 [Farewell]
 You’re ready!

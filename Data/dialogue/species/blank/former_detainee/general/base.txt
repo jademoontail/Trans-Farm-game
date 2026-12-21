@@ -1,0 +1,10 @@
+# One dialogue option per line. Blank lines and # comments are ignored.
+Work list loaded. Every task is exactly where it belongs.
+The next work assignment is ready.
+I remember a gate in the dark for a moment. Strange. The next job is ready.
+A fragment of an old memory appeared, then faded. Back to the work list.
+Oh! Another task completed. Wonderful!
+Was I doing something else before? Never mind, my work list is ready.
+I am a Blank. This is my home.
+Was there a gate I tried to get through? Oh! I must have been checking it for work.
+I have always worked here. At least, that is what I remember.

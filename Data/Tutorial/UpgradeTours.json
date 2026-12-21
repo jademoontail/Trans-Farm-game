@@ -1,0 +1,107 @@
+{
+  "Farm Plots": [
+    [
+      "Pick a crop",
+      "crop_choice_menu",
+      "Welcome to your plots! Choose the crop you want to plant here."
+    ],
+    [
+      "Stock up on seeds",
+      "seed_shop_button",
+      "Open the Seed Shop when you need seeds. Check what you own before buying more."
+    ],
+    [
+      "Plant and harvest",
+      "crop_plot_grid",
+      "Select an empty plot to plant your chosen seed. Come back when the crop is mature to harvest it."
+    ]
+  ],
+  "Fabricator": [
+    [
+      "Choose a recipe",
+      "fab_recipe_menu",
+      "Pick what you want to make. Use the recipe search to narrow down the list."
+    ],
+    [
+      "Check the ingredients",
+      "fab_info",
+      "Read the recipe requirements, then load the ingredients the machine calls for."
+    ],
+    [
+      "Start the machine",
+      "fab_action",
+      "When the ingredients and machine capacity are ready, start the craft. Collect the finished item from the chamber."
+    ]
+  ],
+  "Visitor Center": [
+    [
+      "Welcome your guests",
+      "vc_page.b",
+      "This is the front desk! This button opens or closes admissions. Leave the center open with a public attraction to welcome guests."
+    ],
+    [
+      "Watch arrivals",
+      "vc_page.arrivals",
+      "Watch here for the next group. The first guest of the day can bring an eligible commission."
+    ],
+    [
+      "Check requests",
+      "vc_page.commissions_button",
+      "When a request arrives, this tab shows the count. Open it when you’re ready to meet the visitor."
+    ],
+    [
+      "The magazine rack",
+      "vc_page.rack.action",
+      "See the rack under the window? Open Magazine Library to learn how to stock it. Some visitors publish their stories after you complete their commissions."
+    ]
+  ],
+  "Advertising": [
+    [
+      "Browse campaigns",
+      "studio_office.next",
+      "Use Back and Next to browse the campaigns you’ve unlocked. Search by name or use the filters to narrow the list."
+    ],
+    [
+      "Check the campaign",
+      "studio_office.test",
+      "Details explains what this campaign does. Check the filming cost and the price to run it before you spend credits."
+    ],
+    [
+      "Film and run",
+      "studio_office.action",
+      "Film the campaign once, then use Run to put it on air. A weekly campaign runs through the end of the current week."
+    ],
+    [
+      "See what’s on air",
+      "studio_office.reset_button",
+      "Live lists your active campaigns. To pause a permanent campaign, browse to it and choose Take off air. Resume brings its bonus back for free."
+    ]
+  ],
+  "Magazines": [
+    [
+      "Unlock an issue",
+      "vc_page.rack.action",
+      "An empty library is normal at first. Complete Can Crushers or Choir Boy, then check back the next game day for the issue featuring that visitor."
+    ],
+    [
+      "Buy a display copy",
+      "vc_page.rack.cv",
+      "Click Buy under an available cover. An issue costs 100 credits. You buy the display copy once and can put it back on the rack whenever you like."
+    ],
+    [
+      "Arrange the rack",
+      "vc_page.rack.cv",
+      "Drag a cover from the library onto a shelf slot and release it. Drop it onto another displayed issue to swap their places. With the library open, drag a cover back into the drawer to put it away."
+    ],
+    [
+      "Read the story",
+      "vc_page.rack.cv",
+      "Click a shelved cover without dragging to see the full image. Choose Read article for the interview and its rack bonuses. Back to rack returns you here."
+    ],
+    [
+      "Earn sales and bonuses",
+      "vc_page.rack.cv",
+      "Displayed issues give each guest a 10% chance to buy a copy for 10 credits. You keep your display copy. Metal favors Goat volunteers and SIN favors Demon volunteers. Each also boosts male-to-female requests and adds one guest per arriving group while shelved."
+    ]
+  ]
+}

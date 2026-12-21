@@ -1,0 +1,13 @@
+{
+  "id": "trans_pool",
+  "order": 0,
+  "title": "Trans volunteer pool",
+  "image": "trans_pool.png",
+  "film_cost": 300,
+  "run_cost": 200,
+  "duration": "permanent",
+  "requires": [],
+  "effects": {
+    "gender_change_points": 15
+  }
+}
