@@ -1,2 +1,0 @@
-# One dialogue option per line. Blank lines and # comments are ignored.
-Facility damage detected. Repairs are recommended.

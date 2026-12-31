@@ -1,3 +1,0 @@
-# One dialogue option per line. Blank lines and # comments are ignored.
-Today’s production schedule is all set.
-The stall has been prepared for today’s work.

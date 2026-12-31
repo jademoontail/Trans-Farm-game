@@ -1,2 +1,0 @@
-# One dialogue option per line. Blank lines and # comments are ignored.
-The fabrication queue is ready for the next order.
